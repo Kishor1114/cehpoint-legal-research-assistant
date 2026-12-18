@@ -8,6 +8,34 @@ class LLMServiceError(Exception):
     pass
 
 
+def normalize_llm_output(text: str) -> str:
+    """
+    Normalize common mojibake sequences generated in LLM responses.
+    Preserve valid Unicode text and citation markers.
+    """
+
+    replacements = {
+        "â¯": " ",
+        "âs": "'s",
+        "â€™": "'",
+        "â€˜": "'",
+        "â€œ": '"',
+        "â€\x9d": '"',
+        "â€“": "–",
+        "â€”": "—",
+        "â€¢": "•",
+        "â¢": "•",
+        "Â ": " ",
+        "Â": "",
+        "�": "",
+    }
+
+    for corrupted, corrected in replacements.items():
+        text = text.replace(corrupted, corrected)
+
+    return text.strip()
+
+
 class GroqService:
 
     def __init__(self):
@@ -74,7 +102,7 @@ class GroqService:
                     "Please try again."
                 )
 
-            return answer.strip()
+            return normalize_llm_output(answer)
 
         except LLMServiceError:
             raise

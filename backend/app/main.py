@@ -7,6 +7,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.database.connection import init_db
 from app.api.health import router as health_router
 from app.api.research import router as research_router
+from app.api.threads import router as threads_router
+from app.api.library import router as library_router
 
 from app.config import APP_NAME, APP_VERSION, FRONTEND_URL
 
@@ -55,6 +57,13 @@ app.include_router(
     research_router
 )
 
+app.include_router(
+    library_router
+)
+
+app.include_router(
+    threads_router
+)
 
 # Root Endpoint
 @app.get("/")

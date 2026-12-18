@@ -1,0 +1,243 @@
+
+[
+  {
+    "id": 1,
+    "category": "DPDP Act",
+    "question": "What grounds allow a Data Fiduciary to process personal data under the DPDP Act?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "4"}]
+  },
+  {
+    "id": 2,
+    "category": "DPDP Act",
+    "question": "What information should a Data Fiduciary provide in a notice to a Data Principal?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "5"}]
+  },
+  {
+    "id": 3,
+    "category": "DPDP Act",
+    "question": "What requirements apply when obtaining consent for processing personal data?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "6"}]
+  },
+  {
+    "id": 4,
+    "category": "DPDP Act",
+    "question": "Under what circumstances may a Data Fiduciary process personal data for certain legitimate uses?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "7"}]
+  },
+  {
+    "id": 5,
+    "category": "DPDP Act",
+    "question": "What general obligations does the DPDP Act prescribe for a Data Fiduciary?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "8"}]
+  },
+  {
+    "id": 6,
+    "category": "DPDP Act",
+    "question": "What additional requirements apply to processing personal data of children?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "9"}]
+  },
+  {
+    "id": 7,
+    "category": "DPDP Act",
+    "question": "What additional obligations apply to a Significant Data Fiduciary?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "10"}]
+  },
+  {
+    "id": 8,
+    "category": "DPDP Act",
+    "question": "What rights does a Data Principal have to access information about personal data?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "11"}]
+  },
+  {
+    "id": 9,
+    "category": "DPDP Act",
+    "question": "How can a Data Principal request correction, completion or erasure of personal data?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "12"}]
+  },
+  {
+    "id": 10,
+    "category": "DPDP Act",
+    "question": "What grievance redressal rights are available to a Data Principal?",
+    "expected_sources": [{"document_id": 2, "reference_type": "section", "reference_number": "13"}]
+  },
+  {
+    "id": 11,
+    "category": "DPDP Rules",
+    "question": "What requirements govern the notice given by a Data Fiduciary to a Data Principal?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "3"}]
+  },
+  {
+    "id": 12,
+    "category": "DPDP Rules",
+    "question": "What are the registration and obligations of a Consent Manager?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "4"}]
+  },
+  {
+    "id": 13,
+    "category": "DPDP Rules",
+    "question": "What reasonable security safeguards must a Data Fiduciary implement?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "6"}]
+  },
+  {
+    "id": 14,
+    "category": "DPDP Rules",
+    "question": "What must a Data Fiduciary do when a personal data breach occurs?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "7"}]
+  },
+  {
+    "id": 15,
+    "category": "DPDP Rules",
+    "question": "When may a specified purpose be treated as no longer being served?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "8"}]
+  },
+  {
+    "id": 16,
+    "category": "DPDP Rules",
+    "question": "What contact information must a Data Fiduciary provide for questions about personal data processing?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "9"}]
+  },
+  {
+    "id": 17,
+    "category": "DPDP Rules",
+    "question": "How must verifiable consent be obtained for processing a child's personal data?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "10"}]
+  },
+  {
+    "id": 18,
+    "category": "DPDP Rules",
+    "question": "What additional obligations apply to a Significant Data Fiduciary under the DPDP Rules?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "13"}]
+  },
+  {
+    "id": 19,
+    "category": "DPDP Rules",
+    "question": "What arrangements must be made to enable Data Principals to exercise their rights?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "14"}]
+  },
+  {
+    "id": 20,
+    "category": "DPDP Rules",
+    "question": "What conditions may apply to the transfer of personal data outside India?",
+    "expected_sources": [{"document_id": 3, "reference_type": "rule", "reference_number": "15"}]
+  },
+  {
+    "id": 21,
+    "category": "IT Act",
+    "question": "What does the Information Technology Act say about legal recognition of electronic records?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "4"}]
+  },
+  {
+    "id": 22,
+    "category": "IT Act",
+    "question": "How does the IT Act recognise electronic signatures?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "5"}]
+  },
+  {
+    "id": 23,
+    "category": "IT Act",
+    "question": "What is the validity of contracts formed through electronic means?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "10A"}]
+  },
+  {
+    "id": 24,
+    "category": "IT Act",
+    "question": "What compensation provisions apply when a body corporate fails to protect data?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "43A"}]
+  },
+  {
+    "id": 25,
+    "category": "IT Act",
+    "question": "What acts can attract penalties for damage to computer systems or computer resources?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "43"}]
+  },
+  {
+    "id": 26,
+    "category": "IT Act",
+    "question": "What does the IT Act provide about punishment for identity theft?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "66C"}]
+  },
+  {
+    "id": 27,
+    "category": "IT Act",
+    "question": "What provisions address cheating by personation using computer resources?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "66D"}]
+  },
+  {
+    "id": 28,
+    "category": "IT Act",
+    "question": "What obligations does the IT Act impose on intermediaries to preserve and retain information?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "67C"}]
+  },
+  {
+    "id": 29,
+    "category": "IT Act",
+    "question": "Under what conditions can an intermediary claim exemption from liability?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "79"}]
+  },
+  {
+    "id": 30,
+    "category": "IT Act",
+    "question": "What provision addresses compensation or penalties for breach of confidentiality and privacy?",
+    "expected_sources": [{"document_id": 1, "reference_type": "section", "reference_number": "72"}]
+  },
+  {
+    "id": 31,
+    "category": "Intermediary Rules",
+    "question": "What due diligence obligations must an intermediary observe under the 2021 Rules?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "3"}]
+  },
+  {
+    "id": 32,
+    "category": "Intermediary Rules",
+    "question": "How can a person appeal against a grievance decision through the Grievance Appellate Committee?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "3A"}]
+  },
+  {
+    "id": 33,
+    "category": "Intermediary Rules",
+    "question": "What additional due diligence must a Significant Social Media Intermediary observe?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "4"}]
+  },
+  {
+    "id": 34,
+    "category": "Intermediary Rules",
+    "question": "What happens when an intermediary does not observe the due diligence requirements under the Rules?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "7"}]
+  },
+  {
+    "id": 35,
+    "category": "Intermediary Rules",
+    "question": "What is the procedure for furnishing and processing grievances under Part III?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "10"}]
+  },
+  {
+    "id": 36,
+    "category": "Intermediary Rules",
+    "question": "What role does the self-regulating mechanism at Level I perform?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "11"}]
+  },
+  {
+    "id": 37,
+    "category": "Intermediary Rules",
+    "question": "What is the role of the oversight mechanism under the Intermediary Rules?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "13"}]
+  },
+  {
+    "id": 38,
+    "category": "Intermediary Rules",
+    "question": "Under what circumstances can information be blocked in an emergency?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "16"}]
+  },
+  {
+    "id": 39,
+    "category": "Intermediary Rules",
+    "question": "What information must an intermediary furnish under Rule 18?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "18"}]
+  },
+  {
+    "id": 40,
+    "category": "Intermediary Rules",
+    "question": "What disclosure obligations are addressed by Rule 19?",
+    "expected_sources": [{"document_id": 4, "reference_type": "rule", "reference_number": "19"}]
+  }
+]

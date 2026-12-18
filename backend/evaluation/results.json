@@ -1,0 +1,2324 @@
+{
+  "total_questions": 40,
+  "top_k": 5,
+  "candidate_limit": 30,
+  "overall_metrics": {
+    "hit_at_5": 1.0,
+    "mrr": 0.9133,
+    "expected_source_recall": 1.0,
+    "hits": 40,
+    "misses": 0
+  },
+  "category_metrics": {
+    "DPDP Act": {
+      "total": 10,
+      "hits": 10,
+      "misses": 0,
+      "hit_at_5": 1.0,
+      "mrr": 0.9333
+    },
+    "DPDP Rules": {
+      "total": 10,
+      "hits": 10,
+      "misses": 0,
+      "hit_at_5": 1.0,
+      "mrr": 0.85
+    },
+    "IT Act": {
+      "total": 10,
+      "hits": 10,
+      "misses": 0,
+      "hit_at_5": 1.0,
+      "mrr": 0.95
+    },
+    "Intermediary Rules": {
+      "total": 10,
+      "hits": 10,
+      "misses": 0,
+      "hit_at_5": 1.0,
+      "mrr": 0.92
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "category": "DPDP Act",
+      "question": "What grounds allow a Data Fiduciary to process personal data under the DPDP Act?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "4"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Grounds for processing personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "15",
+          "title": "Transfer of personal data outside the territory of India.— Any personal data processed by a Data",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 3,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "id": 2,
+      "category": "DPDP Act",
+      "question": "What information should a Data Fiduciary provide in a notice to a Data Principal?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "5"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "5",
+          "title": "Notice",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "Notice given by Data Fiduciary to Data Principal. —The notice given by the Data Fiduciary to the",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "9",
+          "title": "Contact information of person to answer questions about processing.— Every Data Fiduciary shall",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 3,
+      "category": "DPDP Act",
+      "question": "What requirements apply when obtaining consent for processing personal data?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "6"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Consent",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "10",
+          "title": "Verifiable consent for processing of personal data of child",
+          "priority_match": true
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Grounds for processing personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "11",
+          "title": "Verifiable consent for processing of personal data of person with disability who has lawful",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 4,
+      "category": "DPDP Act",
+      "question": "Under what circumstances may a Data Fiduciary process personal data for certain legitimate uses?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "7"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Grounds for processing personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 5,
+      "category": "DPDP Act",
+      "question": "What general obligations does the DPDP Act prescribe for a Data Fiduciary?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "8"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "10",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 6,
+      "category": "DPDP Act",
+      "question": "What additional requirements apply to processing personal data of children?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "9"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "10",
+          "title": "Verifiable consent for processing of personal data of child",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Grounds for processing personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "11",
+          "title": "Verifiable consent for processing of personal data of person with disability who has lawful",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 7,
+      "category": "DPDP Act",
+      "question": "What additional obligations apply to a Significant Data Fiduciary?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "10"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "10",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 8,
+      "category": "DPDP Act",
+      "question": "What rights does a Data Principal have to access information about personal data?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "11"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Right to access information about personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "14",
+          "title": "Rights of Data Principals",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Duties of Data Principal.—A Data Principal shall perform the following duties, namely:—",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "12",
+          "title": "Right to correction and erasure of personal data",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 9,
+      "category": "DPDP Act",
+      "question": "How can a Data Principal request correction, completion or erasure of personal data?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "12"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "12",
+          "title": "Right to correction and erasure of personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Duties of Data Principal.—A Data Principal shall perform the following duties, namely:—",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Grounds for processing personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Right to access information about personal data",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 10,
+      "category": "DPDP Act",
+      "question": "What grievance redressal rights are available to a Data Principal?",
+      "expected_sources": [
+        {
+          "document_id": 2,
+          "reference_type": "section",
+          "reference_number": "13"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "13",
+          "title": "Right of grievance redressal",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "14",
+          "title": "Rights of Data Principals",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Duties of Data Principal.—A Data Principal shall perform the following duties, namely:—",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "12",
+          "title": "Right to correction and erasure of personal data",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 11,
+      "category": "DPDP Rules",
+      "question": "What requirements govern the notice given by a Data Fiduciary to a Data Principal?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "3"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "5",
+          "title": "Notice",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "Notice given by Data Fiduciary to Data Principal. —The notice given by the Data Fiduciary to the",
+          "priority_match": true
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "14",
+          "title": "Rights of Data Principals",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "9",
+          "title": "Contact information of person to answer questions about processing.— Every Data Fiduciary shall",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 2,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": 12,
+      "category": "DPDP Rules",
+      "question": "What are the registration and obligations of a Consent Manager?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "4"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "4",
+          "title": "Registration and obligations of Consent Manager",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Consent",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "11",
+          "title": "Verifiable consent for processing of personal data of person with disability who has lawful",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "13",
+          "title": "Right of grievance redressal",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "14",
+          "title": "Rights of Data Principals",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 13,
+      "category": "DPDP Rules",
+      "question": "What reasonable security safeguards must a Data Fiduciary implement?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "6"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "6",
+          "title": "Reasonable security safeguards",
+          "priority_match": true
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43A",
+          "title": "Compensation for failure to protect data.–Where a body corporate, possessing, dealing or",
+          "priority_match": true
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 2,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": 14,
+      "category": "DPDP Rules",
+      "question": "What must a Data Fiduciary do when a personal data breach occurs?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "7"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "7",
+          "title": "Intimation of personal data breach",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Right to access information about personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "12",
+          "title": "Right to correction and erasure of personal data",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 15,
+      "category": "DPDP Rules",
+      "question": "When may a specified purpose be treated as no longer being served?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "8"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "8",
+          "title": "Time period for specified purpose to be deemed as no longer being served",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "74",
+          "title": "Publication for fraudulent purpose.–Whoever knowingly creates, publishes or otherwise makes",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "16",
+          "title": "Exemption from Act for research, archiving or statistical purposes. —The provisions of the Act",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "60",
+          "title": "Limitation.–The provisions of the Limitation Act, 1963 (36 of 1963), shall, as far as may be,",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 16,
+      "category": "DPDP Rules",
+      "question": "What contact information must a Data Fiduciary provide for questions about personal data processing?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "9"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "9",
+          "title": "Contact information of person to answer questions about processing.— Every Data Fiduciary shall",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Right to access information about personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 17,
+      "category": "DPDP Rules",
+      "question": "How must verifiable consent be obtained for processing a child's personal data?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "10"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Consent",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "10",
+          "title": "Verifiable consent for processing of personal data of child",
+          "priority_match": true
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "11",
+          "title": "Verifiable consent for processing of personal data of person with disability who has lawful",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 2,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": 18,
+      "category": "DPDP Rules",
+      "question": "What additional obligations apply to a Significant Data Fiduciary under the DPDP Rules?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "13"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "10",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "40",
+          "title": "Power to make rules",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 19,
+      "category": "DPDP Rules",
+      "question": "What arrangements must be made to enable Data Principals to exercise their rights?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "14"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "14",
+          "title": "Rights of Data Principals",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Duties of Data Principal.—A Data Principal shall perform the following duties, namely:—",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "14",
+          "title": "Right to nominate",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Right to access information about personal data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "13",
+          "title": "Right of grievance redressal",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 20,
+      "category": "DPDP Rules",
+      "question": "What conditions may apply to the transfer of personal data outside India?",
+      "expected_sources": [
+        {
+          "document_id": 3,
+          "reference_type": "rule",
+          "reference_number": "15"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "15",
+          "title": "Transfer of personal data outside the territory of India.— Any personal data processed by a Data",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "16",
+          "title": "Processing of personal data outside India",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Certain legitimate uses.—A Data Fiduciary may process personal data of a Data Principal for",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "75",
+          "title": "Act to apply for offence or contravention committed outside India",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Processing of personal data for provision or issue of subsidy, benefit, service, certificate, licence or",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 21,
+      "category": "IT Act",
+      "question": "What does the Information Technology Act say about legal recognition of electronic records?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "4"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "4",
+          "title": "Legal recognition of electronic records.–Where any law provides that information or any other",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "5",
+          "title": "Legal recognition of 1[electronic signatures].–Where any law provides that information or any",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Use of electronic records and 1[electronic signatures] in Government and its agencies.–(1)",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "7",
+          "title": "Retention of electronic records",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "11",
+          "title": "Attribution of electronic records.–An electronic record shall be attributed to the originator–",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 22,
+      "category": "IT Act",
+      "question": "How does the IT Act recognise electronic signatures?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "5"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "10",
+          "title": "Power to make rules by Central Government in respect of 1[electronic signature].–The",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "5",
+          "title": "Legal recognition of 1[electronic signatures].–Where any law provides that information or any",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "3A",
+          "title": "Electronic signature",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Use of electronic records and 1[electronic signatures] in Government and its agencies.–(1)",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Secure electronic signature.– An electronic signature shall be deemed to be a secure electronic",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 2,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": 23,
+      "category": "IT Act",
+      "question": "What is the validity of contracts formed through electronic means?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "10A"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "10A",
+          "title": "Validity of contracts formed through electronic means.–Where in a contract formation, the",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79A",
+          "title": "Central Government to notify Examiner of Electronic Evidence.–The Central Government",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "6",
+          "title": "Use of electronic records and 1[electronic signatures] in Government and its agencies.–(1)",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "15",
+          "title": "Secure electronic signature.– An electronic signature shall be deemed to be a secure electronic",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "3A",
+          "title": "Electronic signature",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 24,
+      "category": "IT Act",
+      "question": "What compensation provisions apply when a body corporate fails to protect data?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "43A"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43A",
+          "title": "Compensation for failure to protect data.–Where a body corporate, possessing, dealing or",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43",
+          "title": "6[Penalty and compensation] for damage to computer, computer system, etc.–If any person",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "7",
+          "title": "Intimation of personal data breach",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "9",
+          "title": "Processing of personal data of children",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 25,
+      "category": "IT Act",
+      "question": "What acts can attract penalties for damage to computer systems or computer resources?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "43"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43",
+          "title": "6[Penalty and compensation] for damage to computer, computer system, etc.–If any person",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66B",
+          "title": "Punishment for dishonestly receiving stolen computer resource or communication device.–",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "65",
+          "title": "Tampering with computer source documents.–Whoever knowingly or intentionally conceals,",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "76",
+          "title": "Confiscation.–Any computer, computer system, floppies, compact disks, tape drives or any other",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "77",
+          "title": "Compensation, penalties or confiscation not to interfere with other punishment.–No",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 26,
+      "category": "IT Act",
+      "question": "What does the IT Act provide about punishment for identity theft?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "66C"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66C",
+          "title": "Punishment for identity theft.–Whoever, fraudulently or dishonestly make use of the",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "72",
+          "title": "Penalty for Breach of confidentiality and privacy.–Save as otherwise provided in this Act or",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66B",
+          "title": "Punishment for dishonestly receiving stolen computer resource or communication device.–",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66",
+          "title": "Computer related offences.–If any person, dishonestly or fraudulently, does any act referred to",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66D",
+          "title": "Punishment for cheating by personation by using computer resource.–Whoever, by means",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 27,
+      "category": "IT Act",
+      "question": "What provisions address cheating by personation using computer resources?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "66D"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66D",
+          "title": "Punishment for cheating by personation by using computer resource.–Whoever, by means",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "66B",
+          "title": "Punishment for dishonestly receiving stolen computer resource or communication device.–",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "65",
+          "title": "Tampering with computer source documents.–Whoever knowingly or intentionally conceals,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43",
+          "title": "6[Penalty and compensation] for damage to computer, computer system, etc.–If any person",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 28,
+      "category": "IT Act",
+      "question": "What obligations does the IT Act impose on intermediaries to preserve and retain information?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "67C"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "67C",
+          "title": "Preservation and retention of information by intermediaries",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 29,
+      "category": "IT Act",
+      "question": "Under what conditions can an intermediary claim exemption from liability?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "79"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Exemptions from certain obligations applicable to processing of personal data of child",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "17",
+          "title": "Exemptions",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 30,
+      "category": "IT Act",
+      "question": "What provision addresses compensation or penalties for breach of confidentiality and privacy?",
+      "expected_sources": [
+        {
+          "document_id": 1,
+          "reference_type": "section",
+          "reference_number": "72"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "72",
+          "title": "Penalty for Breach of confidentiality and privacy.–Save as otherwise provided in this Act or",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "72A",
+          "title": "5[Penalty] for disclosure of information in breach of lawful contract.–Save as otherwise",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "43",
+          "title": "6[Penalty and compensation] for damage to computer, computer system, etc.–If any person",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "33",
+          "title": "Penalties",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "77",
+          "title": "Compensation, penalties or confiscation not to interfere with other punishment.–No",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 31,
+      "category": "Intermediary Rules",
+      "question": "What due diligence obligations must an intermediary observe under the 2021 Rules?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "3"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "4",
+          "title": "Additional due diligence to be observed by significant social media intermediary 4[and",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "7",
+          "title": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the provisions",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 32,
+      "category": "Intermediary Rules",
+      "question": "How can a person appeal against a grievance decision through the Grievance Appellate Committee?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "3A"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3A",
+          "title": "Appeal to Grievance Appellate Committee(s)",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "62",
+          "title": "Appeal to High Court.–Any person aggrieved by any decision or order of the 1[Appellate",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "29",
+          "title": "Appeal to Appellate Tribunal",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "10",
+          "title": "Furnishing and processing of grievance",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "57",
+          "title": "Appeal to 2[Appellate Tribunal]",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 33,
+      "category": "Intermediary Rules",
+      "question": "What additional due diligence must a Significant Social Media Intermediary observe?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "4"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "4",
+          "title": "Additional due diligence to be observed by significant social media intermediary 4[and",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 34,
+      "category": "Intermediary Rules",
+      "question": "What happens when an intermediary does not observe the due diligence requirements under the Rules?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "7"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "7",
+          "title": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the provisions",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "4",
+          "title": "Additional due diligence to be observed by significant social media intermediary 4[and",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 35,
+      "category": "Intermediary Rules",
+      "question": "What is the procedure for furnishing and processing grievances under Part III?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "10"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "10",
+          "title": "Furnishing and processing of grievance",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "18",
+          "title": "Furnishing of information",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "28",
+          "title": "Procedure to be followed by Board",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3A",
+          "title": "Appeal to Grievance Appellate Committee(s)",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "8",
+          "title": "Application of this Part",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 36,
+      "category": "Intermediary Rules",
+      "question": "What role does the self-regulating mechanism at Level I perform?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "11"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "11",
+          "title": "Self-Regulating mechanism at Level I",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "12",
+          "title": "Self-regulating body",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Oversight mechanism",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "18",
+          "title": "Functions of Controller.–The Controller may perform all or any of the following functions,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "4A",
+          "title": "Verification of online real money game",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 37,
+      "category": "Intermediary Rules",
+      "question": "What is the role of the oversight mechanism under the Intermediary Rules?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "13"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Oversight mechanism",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "79",
+          "title": "Exemption from liability of intermediary in certain cases",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "7",
+          "title": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the provisions",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 38,
+      "category": "Intermediary Rules",
+      "question": "Under what circumstances can information be blocked in an emergency?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "16"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "16",
+          "title": "Blocking of information in case of emergency",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "70B",
+          "title": "Indian Computer Emergency Response Team to serve as national agency for incident",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "69A",
+          "title": "Power to issue directions for blocking for public access of any information through any",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "72A",
+          "title": "5[Penalty] for disclosure of information in breach of lawful contract.–Save as otherwise",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "36",
+          "title": "Power to call for information.—The Central Government may, for the purposes of this Act,",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": 39,
+      "category": "Intermediary Rules",
+      "question": "What information must an intermediary furnish under Rule 18?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "18"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "23",
+          "title": "Calling for information from Data Fiduciary or intermediary",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "5",
+          "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "3",
+          "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "6",
+          "title": "Notification of other intermediary",
+          "priority_match": false
+        },
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "18",
+          "title": "Furnishing of information",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 5,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "id": 40,
+      "category": "Intermediary Rules",
+      "question": "What disclosure obligations are addressed by Rule 19?",
+      "expected_sources": [
+        {
+          "document_id": 4,
+          "reference_type": "rule",
+          "reference_number": "19"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "document_id": 4,
+          "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+          "reference_type": "rule",
+          "reference_number": "19",
+          "title": "Disclosure of Information",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "72A",
+          "title": "5[Penalty] for disclosure of information in breach of lawful contract.–Save as otherwise",
+          "priority_match": false
+        },
+        {
+          "document_id": 1,
+          "document_title": "Information Technology Act, 2000",
+          "reference_type": "section",
+          "reference_number": "34",
+          "title": "Disclosure",
+          "priority_match": false
+        },
+        {
+          "document_id": 2,
+          "document_title": "Digital Personal Data Protection Act, 2023",
+          "reference_type": "section",
+          "reference_number": "8",
+          "title": "General obligations of Data Fiduciary",
+          "priority_match": false
+        },
+        {
+          "document_id": 3,
+          "document_title": "Digital Personal Data Protection Rules, 2025",
+          "reference_type": "rule",
+          "reference_number": "13",
+          "title": "Additional obligations of Significant Data Fiduciary",
+          "priority_match": false
+        }
+      ],
+      "hit_at_5": true,
+      "first_match_rank": 1,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}
