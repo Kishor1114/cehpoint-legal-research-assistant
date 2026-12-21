@@ -7,6 +7,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
+from app.api.auth import get_current_user
+from app.database.models import User
+
 from app.database.connection import get_db
 from app.database.models import ResearchThread, ResearchMessage
 from app.services.research_service import ResearchService
@@ -34,6 +37,7 @@ research_service = ResearchService()
 def ask_legal_question(
     request: ResearchRequest,
     db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
 ):
     try:
         thread = None
@@ -42,14 +46,17 @@ def ask_legal_question(
         if request.thread_id is not None:
             thread = (
                 db.query(ResearchThread)
-                .filter(ResearchThread.id == request.thread_id)
+                .filter(
+                    ResearchThread.id == request.thread_id,
+                    ResearchThread.user_id == current_user.id,
+                )
                 .first()
             )
 
             if not thread:
                 raise HTTPException(
                     status_code=404,
-                    detail=f"Research thread {request.thread_id} not found.",
+                    detail="Research thread not found.",
                 )
 
         # Generate the legal research answer.

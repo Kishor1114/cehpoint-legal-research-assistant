@@ -9,6 +9,8 @@ from app.api.health import router as health_router
 from app.api.research import router as research_router
 from app.api.threads import router as threads_router
 from app.api.library import router as library_router
+from app.api.evaluation import router as evaluation_router
+from app.api.auth import router as auth_router
 
 from app.config import APP_NAME, APP_VERSION, FRONTEND_URL
 
@@ -63,6 +65,12 @@ app.include_router(
 
 app.include_router(
     threads_router
+)
+app.include_router(
+    evaluation_router
+)
+app.include_router(
+    auth_router
 )
 
 # Root Endpoint

@@ -1,7 +1,7 @@
 
 from pathlib import Path
 
-from sqlalchemy import create_engine
+from sqlalchemy import create_engine, inspect, text
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 from app.config import DATABASE_URL
@@ -45,8 +45,34 @@ def get_db():
         db.close()
 
 
+def run_migrations():
+    """Apply safe, incremental database schema migrations."""
+    if not DATABASE_URL.startswith("sqlite"):
+        return
+
+    inspector = inspect(engine)
+
+    if "research_threads" not in inspector.get_table_names():
+        return
+
+    columns = {
+        column["name"]
+        for column in inspector.get_columns("research_threads")
+    }
+
+    if "user_id" not in columns:
+        with engine.begin() as connection:
+            connection.execute(
+                text(
+                    "ALTER TABLE research_threads "
+                    "ADD COLUMN user_id INTEGER REFERENCES users(id)"
+                )
+            )
+
+
 def init_db():
-    """Create database tables defined by the imported models."""
+    """Create tables and apply incremental schema migrations."""
     from app.database import models  # noqa: F401
 
     Base.metadata.create_all(bind=engine)
+    run_migrations()

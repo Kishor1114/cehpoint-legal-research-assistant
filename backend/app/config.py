@@ -23,3 +23,11 @@ FRONTEND_URL = os.getenv(
     "FRONTEND_URL",
     "http://localhost:5173"
 )
+
+AUTH_SECRET_KEY = os.getenv(
+    "AUTH_SECRET_KEY",
+    "local-development-secret-change-before-deployment"
+)
+AUTH_TOKEN_EXPIRE_MINUTES = int(
+    os.getenv("AUTH_TOKEN_EXPIRE_MINUTES", "720")
+)
