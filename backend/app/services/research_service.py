@@ -177,9 +177,15 @@ class ResearchService:
     @staticmethod
     def _is_penalty_query(question):
         keywords = {
-            "penalty", "penalties", "fine", "fines",
-            "punishment", "monetary", "compensation",
-            "maximum amount", "how much",
+            "penalty",
+            "penalties",
+            "fine",
+            "fines",
+            "punishment",
+            "monetary",
+            "compensation",
+            "maximum amount",
+            "how much",
         }
 
         words = set(re.findall(r"[a-z]+", question.lower()))
@@ -223,11 +229,21 @@ class ResearchService:
         question = question.lower()
 
         keywords = {
-            "security", "secure", "protect", "protection",
-            "breach", "safeguards", "safeguard",
-            "personal information", "personal data",
-            "cybersecurity", "unauthorised access",
+            "security",
+            "secure",
+            "cybersecurity",
+            "cyber security",
+            "security safeguards",
+            "reasonable security",
+            "data breach",
+            "personal data breach",
+            "unauthorised access",
             "unauthorized access",
+            "encryption",
+            "obfuscation",
+            "masking",
+            "malware",
+            "computer contaminant",
         }
 
         return any(
@@ -270,13 +286,13 @@ class ResearchService:
                 "(13 November 2025).\n"
                 "- Rule 4 was scheduled to commence one year after "
                 "publication (13 November 2026). That scheduled date "
-                "has passed as of 18 December 2026. The available "
+                "has passed as of 22 December 2026. The available "
                 "corpus does not establish whether a later notification "
                 "changed its commencement position.\n"
                 "- Rules 3, 5 to 16, 22 and 23 are scheduled to commence "
                 "eighteen months after publication (13 May 2027).\n"
                 "- Therefore Rules 6 and 9 are future provisions as of "
-                "18 December 2026 under the uploaded notification.\n"
+                "22 December 2026 under the uploaded notification.\n"
                 "- Do not describe Rules 6 or 9 as current operative "
                 "requirements. They may be discussed as scheduled "
                 "provisions and preparation topics only.\n"
@@ -598,11 +614,6 @@ class ResearchService:
 
     @staticmethod
     def _has_retrieval_support(question, sources):
-        """
-        Check whether the question belongs to the legal topics
-        covered by the retrieved Indian legal corpus.
-        """
-
         if not sources:
             return False
 
@@ -610,15 +621,22 @@ class ResearchService:
 
         provision_match = re.search(
             r"\b(?:section|rule)\s+(\d+[a-z]?)\b",
-            question.lower(),
+            question_lower,
         )
 
         if provision_match:
             requested_number = provision_match.group(1).upper()
 
+            requested_type = (
+                "section"
+                if "section" in provision_match.group(0).lower()
+                else "rule"
+            )
+
             if any(
                 str(source.get("section_number", "")).upper()
                 == requested_number
+                and source.get("node_type") == requested_type
                 for source in sources
             ):
                 return True
@@ -628,6 +646,7 @@ class ResearchService:
             "personal information",
             "data protection",
             "data fiduciary",
+            "data fiduciaries",
             "data principal",
             "data processor",
             "digital personal data",
@@ -643,16 +662,54 @@ class ResearchService:
             "it act",
             "dpdp",
             "electronic records",
+            "electronic contract",
+            "electronic contracts",
+            "electronic signature",
             "computer resource",
+            "computer system",
+            "computer network",
             "sensitive personal data",
+            "intermediary",
+            "intermediaries",
+            "social media intermediary",
+            "significant social media intermediary",
+            "due diligence",
+            "grievance",
+            "grievance redressal",
+            "grievance appellate committee",
+            "oversight mechanism",
+            "publisher",
+            "news and current affairs",
+            "online curated content",
+            "exemption from liability",
+            "safe harbour",
+            "personation",
+            "cheating",
+            "tampering",
+            "unauthorized access",
+            "unauthorised access",
+            "damage to computer",
+            "computer source code",
+            "electronic authentication",
+            "validity of contracts",
+            "data retention",
+            "information disclosure",
+            "specified purpose",
+            "purpose is no longer being served",
+            "no longer being served",
+            "retention period",
+            "retention of personal data",
+            "deletion of personal data",
+            "erasure of personal data",
         ]
 
-        has_legal_topic = any(
-            phrase in question_lower
+        question_topics = [
+            phrase
             for phrase in legal_topic_phrases
-        )
+            if phrase in question_lower
+        ]
 
-        if not has_legal_topic:
+        if not question_topics:
             return False
 
         corpus_text = " ".join(
@@ -667,8 +724,7 @@ class ResearchService:
 
         return any(
             phrase in corpus_text
-            for phrase in legal_topic_phrases
-            if phrase in question_lower
+            for phrase in question_topics
         )
 
     @staticmethod
@@ -739,13 +795,61 @@ class ResearchService:
             "status": "insufficient_sources",
         }
 
+    def _repair_uncited_answer(
+        self,
+        question,
+        original_answer,
+        source_context,
+        commencement_notice,
+    ):
+        repair_prompt = f"""
+The previous generated answer failed citation validation.
+
+You must now produce a fresh, concise answer to the legal question.
+
+LEGAL QUESTION:
+{question}
+
+AVAILABLE LEGAL SOURCE MATERIAL:
+{json.dumps(source_context, ensure_ascii=False)}
+
+APPLICATION-PROVIDED COMMENCEMENT QUALIFICATION:
+{commencement_notice or "No additional commencement qualification is available."}
+
+PREVIOUS ANSWER:
+{original_answer}
+
+MANDATORY CITATION REQUIREMENTS:
+
+1. Every factual legal statement must have an inline citation.
+2. Use the exact source ID format, such as [S1] or [S2].
+3. The source ID must exist in the supplied source material.
+4. Rule 13 is identified by [S1] if the supplied source mapping
+   identifies Rule 13 as S1. Do not assume this mapping unless
+   it is actually present in the supplied context.
+5. Cite the exact provision that supports each statement.
+6. Do not invent or interchange source IDs.
+7. Do not make unsupported claims about current legal status.
+8. Do not add facts absent from the supplied statutory text.
+9. If the sources do not support an answer, state that limitation.
+10. Return only the corrected answer in Markdown.
+11. Do not explain the citation failure.
+12. Do not omit citations.
+
+Before responding, verify that every legal claim has a citation.
+"""
+
+        return self.llm.generate_answer(
+            system_prompt=SYSTEM_PROMPT,
+            user_prompt=repair_prompt,
+        )
+
     def answer_question(self, db, question: str, limit: int = 5) -> dict:
         question = question.strip()
 
         if not question:
             raise ValueError("Question cannot be empty.")
 
-        # Initial hybrid retrieval.
         retrieved_sources = hybrid_search_legal_sections(
             db=db,
             query=question,
@@ -753,7 +857,6 @@ class ResearchService:
             candidate_limit=30,
         )
 
-        # Keep original retrieval results for refusal suggestions.
         sources = list(retrieved_sources)
 
         is_penalty = self._is_penalty_query(question)
@@ -777,20 +880,16 @@ class ResearchService:
 
         elif is_security:
             self._retrieve_security_sources(db, sources)
-            sources = self._filter_security_sources(sources)
 
         sources = self._deduplicate_sources(sources)
         retrieved_sources = self._deduplicate_sources(retrieved_sources)
 
-        # No relevant filtered provisions.
         if not sources:
             return self._insufficient_sources_response(
                 question,
                 retrieved_sources,
             )
 
-        # Refuse clearly unrelated questions instead of generating
-        # an answer from coincidental semantic retrieval results.
         if not self._has_retrieval_support(question, sources):
             return self._insufficient_sources_response(
                 question,
@@ -816,10 +915,11 @@ class ResearchService:
             print(source["text"][:500])
             print("TEXT END:")
             print(source["text"][-500:])
-        
+
         print("\n========== END SOURCE CHECK ==========\n")
 
         print("\n========== SOURCE CONTEXT SENT TO LLM ==========")
+
         for item in source_context:
             print("\n--------------------------------")
             print("SOURCE ID:", item["source_id"])
@@ -941,9 +1041,33 @@ Do not add a penalty section unless the user asks about penalties.
             selected_sources=selected_sources,
         )
 
-        print("\n========== CITATION VALIDATION ==========")
+        print("\n========== INITIAL CITATION VALIDATION ==========")
         print(validation)
-        print("========================================")
+        print("===============================================")
+
+        if not validation["valid"]:
+            print("\n========== CITATION REPAIR ATTEMPT ==========")
+
+            answer = self._repair_uncited_answer(
+                question=question,
+                original_answer=answer,
+                source_context=source_context,
+                commencement_notice=commencement_notice,
+            )
+
+            print("\n========== REPAIRED ANSWER ==========")
+            print(answer)
+            print("=====================================")
+
+            validation = self._validate_citations(
+                answer=answer,
+                source_context=source_context,
+                selected_sources=selected_sources,
+            )
+
+            print("\n========== REPAIR CITATION VALIDATION ==========")
+            print(validation)
+            print("===============================================")
 
         if not validation["valid"]:
             return {

@@ -1,4 +1,3 @@
-
 from groq import Groq
 
 from app.config import GROQ_API_KEY, GROQ_MODEL
@@ -39,18 +38,33 @@ def normalize_llm_output(text: str) -> str:
 class GroqService:
 
     def __init__(self):
-        if not GROQ_API_KEY:
-            raise LLMServiceError(
-                "GROQ_API_KEY is missing from the environment."
-            )
-
-        if not GROQ_MODEL:
-            raise LLMServiceError(
-                "GROQ_MODEL is missing from the environment."
-            )
-
-        self.client = Groq(api_key=GROQ_API_KEY)
+        self.api_key = GROQ_API_KEY
         self.model = GROQ_MODEL
+        self.client = None
+
+    def _get_client(self):
+        """
+        Initialize the Groq client only when an AI request is made.
+        This allows the application and non-AI endpoints to start
+        without configured Groq credentials.
+        """
+
+        if not self.api_key:
+            raise LLMServiceError(
+                "GROQ_API_KEY is missing from the environment. "
+                "Configure it in the root .env file to enable AI answers."
+            )
+
+        if not self.model:
+            raise LLMServiceError(
+                "GROQ_MODEL is missing from the environment. "
+                "Configure a supported Groq model in the root .env file."
+            )
+
+        if self.client is None:
+            self.client = Groq(api_key=self.api_key)
+
+        return self.client
 
     def generate_answer(
         self,
@@ -59,7 +73,9 @@ class GroqService:
     ) -> str:
 
         try:
-            response = self.client.chat.completions.create(
+            client = self._get_client()
+
+            response = client.chat.completions.create(
                 model=self.model,
                 messages=[
                     {
@@ -109,9 +125,11 @@ class GroqService:
 
         except Exception as exc:
             print("\n========== GROQ API ERROR ==========")
-            print(repr(exc))
+            print("Model:", self.model)
+            print("Error type:", type(exc).__name__)
+            print("Error:", repr(exc))
             print("====================================\n")
 
             raise LLMServiceError(
-                "Groq API request failed. Check the backend logs."
+                f"Groq API request failed: {type(exc).__name__}: {exc}"
             ) from exc
