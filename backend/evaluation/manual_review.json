@@ -2005,8 +2005,92 @@
         "reference_number": "10"
       }
     ],
-    "status": "generation_error",
-    "error": "Groq API request failed: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01km0x1qf9e28ar18xteabth97` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198713, Requested 3881. Please try again in 18m40.608s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    "status": "success",
+    "answer": "**Important commencement qualification**\n\nDPDP RULES COMMENCEMENT QUALIFICATION:\nThe uploaded DPDP Rules, 2025 notification specifies staggered commencement:\n- Rules 1, 2 and 17 to 21 commenced on publication (13 November 2025).\n- Rule 4 was scheduled to commence one year after publication (13 November 2026). That scheduled date has passed as of 22 December 2026. The available corpus does not establish whether a later notification changed its commencement position.\n- Rules 3, 5 to 16, 22 and 23 are scheduled to commence eighteen months after publication (13 May 2027).\n- Therefore Rules 6 and 9 are future provisions as of 22 December 2026 under the uploaded notification.\n- Do not describe Rules 6 or 9 as current operative requirements. They may be discussed as scheduled provisions and preparation topics only.\nThese conclusions are based on the uploaded notification and do not establish whether a subsequent official notification changed the commencement position.\n\nDPDP ACT COMMENCEMENT QUALIFICATION:\nThe available corpus does not contain the complete commencement notification needed to establish the operative status of individual DPDP Act provisions.\nDescribe supplied Act provisions as statutory text.\nDo not describe them as confirmed current legal duties or assert that an individual provision is in force.\n\n---\n\n**What the supplied legal text says**\n\nRule 10 of the *Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021* sets out the procedure for furnishing and processing grievances under Part III:\n\n1. **Furnishing a grievance** – Any person who has a grievance about content published by a publisher in relation to the Code of Ethics may submit the grievance through the grievance mechanism that the publisher must have established under Rule 11. [S1]\n\n2. **Acknowledgement** – The publisher must generate and issue an acknowledgement of the grievance for the complainant’s benefit within **twenty‑four hours** of the grievance being furnished. [S1]\n\n3. **Manner of redressal** – The grievance must be dealt with as follows:  \n   a. The publisher must address the grievance and inform the complainant of its decision **within fifteen days** of registration of the grievance. [S1]  \n   b. If the publisher does not communicate its decision within the stipulated fifteen days, the grievance is **escalated to the self‑regulating body** of which the publisher is a member. [S1]  \n   c. If the complainant is not satisfied with the publisher’s decision, the complainant may **appeal to the self‑regulating body** within fifteen days of receiving that decision. [S1]  \n   d. The self‑regulating body must address the grievance referred to in clauses (b) and (c) and convey its decision (as guidance or advisory) to the publisher, informing the complainant **within fifteen days** of receipt of the appeal. [S1]  \n   e. If the complainant remains unsatisfied with the self‑regulating body’s decision, the complainant may **appeal to the Oversight Mechanism** referred to in Rule 13 **within fifteen days** of that decision. [S1]\n\n**Commencement / operative status**\n\nThe supplied source provides the textual provisions of Rule 10 but does **not contain any notification or other material establishing the date on which these rules became operative**. Accordingly, the operative status of the grievance‑processing procedure cannot be confirmed from the available sources.  \n\n**Practical recommendations** (not statutory duties)\n\n- Ensure that a functional online grievance mechanism is in place as required by Rule 11.  \n- Automate the generation of acknowledgements so that the 24‑hour requirement can be reliably met.  \n- Maintain a tracking system to record the date of grievance registration and to trigger the 15‑day deadlines for publisher response, escalation, and subsequent appeals.  \n- Keep records of all communications and decisions to demonstrate compliance with the stipulated timelines.  \n\n**Limitations of the available sources**\n\n- No commencement notification for Part III of the Rules is provided; therefore, we cannot state whether the grievance‑processing procedure is presently enforceable.  \n- The answer is based solely on the text of Rule 10 ([S1]); any additional procedural details that may exist in related rules (e.g., Rule 11 or Rule 13) are not covered here because they are not part of the supplied excerpt.",
+    "citations": [
+      {
+        "source_id": "S1",
+        "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "10",
+        "node_type": "rule",
+        "title": "Furnishing and processing of grievance",
+        "page_start": 23,
+        "page_end": 23,
+        "source_filename": "IT Intermediary Rules, 2021.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "S1",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "10",
+        "node_type": "rule",
+        "title": "Furnishing and processing of grievance",
+        "pages": {
+          "start": 23,
+          "end": 23
+        },
+        "text": "10. Furnishing and processing of grievance.—(1) Any person having a grievance regarding\ncontent published by a publisher in relation to the Code of Ethics may furnish his grievance on the\ngrievance mechanism established by the publisher under rule 11.\n(2) The publisher shall generate and issue an acknowledgement of the grievance for the benefit of\nthe complainant within twenty-four hours of it being furnished for information and record.\n(3) The manner of grievance redressal shall have the following arrangement–\n(a) the publisher shall address the grievance and inform the complainant of its decision\nwithin fifteen days of the registration of the grievance;\n(b) if the decision of the publisher is not communicated to the complainant within the\nstipulated fifteen days, the grievance shall be escalated to the level of the self–regulating\nbody of which such publisher is a member.\n(c) where the complainant is not satisfied with the decision of the publisher, it may prefer\nto appeal to the self-regulating body of which such publisher is a member within fifteen\ndays of receiving such a decision.\n(d) the self-regulating body shall address the grievance referred to in clauses (b) and (c),\nand convey its decision in the form of a guidance or advisory to the publisher, and\ninform the complainant of such decision within a period of fifteen days.\n(e) where the complainant is not satisfied with the decision of the self-regulating body, it\nmay, within fifteen days of such decision, prefer an appeal to the Oversight Mechanism\nreferred to in rule 13 for resolution."
+      },
+      {
+        "source_id": "S2",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "18",
+        "node_type": "rule",
+        "title": "Furnishing of information",
+        "pages": {
+          "start": 28,
+          "end": 28
+        },
+        "text": "18. Furnishing of information.—(1) A publisher of news and current affairs content and a\npublisher of online curated content operating in the territory of India, shall inform the Ministry about\nthe details of its entity by furnishing information along with such documents as may be specified,\nfor the purpose of enabling communication and coordination.\n(2) The information referred to in sub-rule (1) shall be furnished within a period of thirty days of\nthe publication of these rules, and where such publisher begins operation in the territory of India or\ncomes into existence after commencement of these rules, within thirty days from the date of start of\nits operations in the territory of India or its coming into existence, as the case may be.\n(3) The publisher of news and current affairs content and the publisher of online curated content\nshall publish periodic compliance report every month mentioning the details of grievances received\nand action taken thereon.\n(4) The Ministry may call for such additional information from the publisher as it may consider\nnecessary for the implementation of this Rule."
+      },
+      {
+        "source_id": "S3",
+        "document": "Digital Personal Data Protection Act, 2023",
+        "document_type": "act",
+        "section_number": "28",
+        "node_type": "section",
+        "title": "Procedure to be followed by Board",
+        "pages": {
+          "start": 17,
+          "end": 18
+        },
+        "text": "28. Procedure to be followed by Board.—(1) The Board shall function as an independent body\nand shall, as far as practicable, function as a digital office, with the receipt of complaints and the\nallocation, hearing and pronouncement of decisions in respect of the same being digital by design, and\nadopt such techno-legal measures as may be prescribed.\n\n(2) The Board may, on receipt of an intimation or complaint or reference or directions as referred\nto in sub-section (1) of section 27, take action in accordance with the provisions of this Act and the\nrules made thereunder.\n(3) The Board shall determine whether there are sufficient grounds to proceed with an inquiry.\n(4) In case the Board determines that there are insufficient grounds, it may, for reasons to be recorded\nin writing, close the proceedings.\n(5) In case the Board determines that there are sufficient grounds to proceed with inquiry, it may,\nfor reasons to be recorded in writing, inquire into the affairs of any person for ascertaining whether such\nperson is complying with or has complied with the provisions of this Act.\n(6) The Board shall conduct such inquiry following the principles of natural justice and shall record\nreasons for its actions during the course of such inquiry.\n(7) For the purposes of discharging its functions under this Act, the Board shall have the same powers\nas are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), in respect of matters\nrelating to—\n(a) summoning and enforcing the attendance of any person and examining her on oath;\n(b) receiving evidence of affidavit requiring the discovery and production of documents;\n(c) inspecting any data, book, document, register, books of account or any other document; and\n(d) such other matters as may be prescribed.\n(8) The Board or its officers shall not prevent access to any premises or take into custody any\nequipment or any item that may adversely affect the day-to-day functioning of a person.\n(9) The Board may require the services of any police officer or any officer of the Central\nGovernment or a State Government to assist it for the purposes of this section and it shall be the duty\nof every such officer to comply with such requisition.\n(10) During the course of the inquiry, if the Board considers it necessary, it may for reasons to be\nrecorded in writing, issue interim orders after giving the person concerned an opportunity of being\nheard.\n(11) On completion of the inquiry and after giving the person concerned an opportunity of being\nheard, the Board may for reasons to be recorded in writing, either close the proceedings or proceed in\naccordance with section 33.\n(12) At any stage after receipt of a complaint, if the Board is of the opinion that the complaint is\nfalse or frivolous, it may issue a warning or impose costs on the complainant."
+      },
+      {
+        "source_id": "S4",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "3A",
+        "node_type": "rule",
+        "title": "Appeal to Grievance Appellate Committee(s)",
+        "pages": {
+          "start": 13,
+          "end": 13
+        },
+        "text": "3A. Appeal to Grievance Appellate Committee(s).—(1) The Central Government shall, by\nnotification, establish one or more Grievance Appellate Committees within three months from the\ndate of commencement of the Information Technology (Intermediary Guidelines and Digital Media\nEthics Code) Amendment Rules, 2022.\n(2) Each Grievance Appellate Committee shall consist of a chairperson and two whole time\nmembers appointed by the Central Government, of which one shall be a member ex-officio and two\nshall be independent members.\n(3) 2[Any person who is aggrieved by a decision of the Grievance Officer or whose grievance is not\nresolved within the period specified for resolution in sub-clause (i) of clause (a) of sub-rule (2) of\nrule 3 or clause (b) of sub-rule (2) of rule 3 or sub-rule (11) of rule 4A, as the case may be,] may\nprefer an appeal to the Grievance Appellate Committee within a period of thirty days from the date\nof receipt of communication from the Grievance Officer.\n(4) The Grievance Appellate Committee shall deal with such appeal expeditiously and shall make\nan endeavour to resolve the appeal finally within thirty calendar days from the date of receipt of the\nappeal.\n(5) While dealing with the appeal if the Grievance Appellate Committee feels necessary, it may seek\nassistance from any person having requisite qualification, experience and expertise in the subject\nmatter.\n(6) The Grievance Appellate Committee shall adopt an online dispute resolution mechanism\nwherein the entire appeal process, from filing of appeal to the decision thereof, shall be conducted\nthrough digital mode.\n(7) Every order passed by the Grievance Appellate Committee shall be complied with by the\nintermediary concerned 3[or the online gaming self-regulatory body concerned, as the case may be,]\nand a report to that effect shall be uploaded on its website.]"
+      },
+      {
+        "source_id": "S5",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "8",
+        "node_type": "rule",
+        "title": "Application of this Part",
+        "pages": {
+          "start": 22,
+          "end": 23
+        },
+        "text": "8. Application of this Part.—(1) The rules made under this Part shall apply to the following persons\nor entities, namely:—\n(a) publishers of news and current affairs content;\n(b) publishers of online curated content; and\nshall be administered by the Ministry of Information and Broadcasting, Government of India, which\nshall be referred to in this Part as the “Ministry”:\n\nProvided that the rules made under this Part shall apply to intermediaries for the purposes\nof rules 15 and 16;\n(2) the rules made under this Part shall apply to the publishers, where,—\n(a) such publisher operates in the territory of India; or\n(b) such publisher conducts systematic business activity of making its content available in\nIndia.\nExplanation.—For the purposes of this rule,—\n(a) a publisher shall be deemed to operate in the territory of India where such publisher\nhas a physical presence in the territory of India;\n(b) “systematic activity” shall mean any structured or organised activity that involves an\nelement of planning, method, continuity or persistence.\n(3) The rules made under this Part shall be in addition to and not in derogation of the provisions of\nany other law for the time being in force and any remedies available under such laws including the\n\n1 Subs. by G.S.R. 120(E), dated 10.02.2026 for “the Indian Penal Code”.\nInformation Technology (Procedure and Safeguards for Blocking of Access of Information by the\nPublic) Rules, 2009."
+      }
+    ],
+    "citation_validation": {
+      "valid": true,
+      "reason": null
+    }
   },
   {
     "id": 37,
@@ -2019,8 +2103,92 @@
         "reference_number": "13"
       }
     ],
-    "status": "generation_error",
-    "error": "Groq API request failed. Check the backend logs."
+    "status": "success",
+    "answer": "**What the supplied legal text says**\n\nRule 13 of the *Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021* creates an “Oversight mechanism”.  The rule requires the Ministry to:\n\n1. **Coordinate and facilitate adherence to the Code of Ethics** by publishers and self‑regulating bodies, and to develop the Oversight Mechanism itself.  \n2. **Perform the following functions** within that mechanism:  \n   - Publish a charter for self‑regulating bodies, including Codes of Practice (a).  \n   - Establish an Inter‑Departmental Committee for hearing grievances (b).  \n   - Refer grievances arising from decisions of self‑regulating bodies (or lack of decision within the prescribed time) to the Inter‑Departmental Committee, and consider any other complaints relating to violations of the Code of Ethics (c).  \n   - Issue guidance and advisories to publishers (d).  \n   - Issue orders and directions to publishers for maintaining and adhering to the Code of Ethics (e).  \n\nThe rule also mandates that the Ministry appoint an officer of not less than Joint Secretary rank as the “Authorised Officer” to issue directions under Rules 15 or 16 [**S1**].\n\n**Commencement / operative status**\n\nThe supplied source provides the text of Rule 13 but does **not** contain any information establishing the date on which this rule (or the Oversight Mechanism it creates) came into force. Accordingly, the operative status of the Oversight Mechanism cannot be confirmed from the available material.\n\n**Practical recommendations** *(not statutory duties)*\n\n- Intermediaries should monitor any notifications or gazette publications from the Ministry that may announce the activation of the Oversight Mechanism or the appointment of the Authorised Officer.  \n- Maintain a compliance register documenting steps taken to align with the Code of Ethics, as the Oversight Mechanism is intended to enforce such adherence.  \n- Establish internal grievance‑handling procedures that can interface with the Inter‑Departmental Committee, should referrals be required.  \n\n**Limitations of the available sources**\n\n- No commencement notice or subsequent amendment is provided for Rule 13; therefore, we cannot state whether the Oversight Mechanism is presently enforceable.  \n- The answer is limited to the text of Rule 13 as reproduced in source [S1]; any later developments or detailed procedural rules (e.g., Rules 15‑16) are not covered here.",
+    "citations": [
+      {
+        "source_id": "S1",
+        "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "13",
+        "node_type": "rule",
+        "title": "Oversight mechanism",
+        "page_start": 25,
+        "page_end": 26,
+        "source_filename": "IT Intermediary Rules, 2021.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "S1",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "13",
+        "node_type": "rule",
+        "title": "Oversight mechanism",
+        "pages": {
+          "start": 25,
+          "end": 26
+        },
+        "text": "13. Oversight mechanism.—(1) The Ministry shall co-ordinate and facilitate the adherence to the\nCode of Ethics by publishers and self regulating bodies, develop an Oversight Mechanism, and\nperform the following functions, namely:—\n(a)\npublish a charter for self regulating bodies, including Codes of Practices for such bodies;\n(b)\nestablish an Inter-Departmental Committee for hearing grievances;\n(c)\nrefer to the Inter-Departmental Committee grievances arising out of the decision of the\nself-regulating body under rule 12, or where no decision has been taken by the self-\nregulating body within the specified time period, or such other complaints or references\nrelating to violation of Code of Ethics as it may consider necessary;\n(d)\nissue appropriate guidance and advisories to publishers;\n(e)\nissue orders and directions to the publishers for maintenance and adherence to the Code\nof Ethics.\n(2) The Ministry shall appoint an officer of the Ministry not below the rank of a Joint Secretary to\nthe Government of India, as the “Authorised Officer”, for the purposes of issuing directions under\nrules 15 or 16, as the case may be."
+      },
+      {
+        "source_id": "S2",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "3",
+        "node_type": "rule",
+        "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+        "pages": {
+          "start": 5,
+          "end": 13
+        },
+        "text": "3. (1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,\na significant social media intermediary and an online gaming intermediary], shall observe the\nfollowing due diligence while discharging its duties, namely:—\n2[(a) the intermediary shall prominently publish on its website, mobile based application or\nboth, as the case may be, the rules and regulations, privacy policy and user agreement\nin English or any language specified in the Eighth Schedule to the Constitution for\naccess or usage of its computer resource by any person in the language of his choice\nand ensure compliance of the same;\n\n1 Subs. by G.S.R. 275(E), dated 6.4.2023 for “social media intermediary and significant social media intermediary”.\n2 Subs. by G.S.R. 794(E), dated 28.10.2022, for clauses (a) and (b) (w.e.f. 28.10.2022). Clauses (a) and (b), before\nsubstitution, stood as under:\n“(a) the intermediary shall prominently publish on its website, mobile based application or both, as the case may\nbe, the rules and regulations, privacy policy and user agreement for access or usage of its computer resource by\nany person;\n(b) the rules and regulations, privacy policy or user agreement of the intermediary shall inform the user of its\ncomputer resource not to host, display, upload, modify, publish, transmit, store, update or share any information\nthat,—\n(i)\nbelongs to another person and to which the user does not have any right;\n(ii)\nis defamatory, obscene, pornographic, paedophilic, invasive of another’s privacy, including bodily\nprivacy, insulting or harassing on the basis of gender, libellous, racially or ethnically objectionable,\nrelating or encouraging money laundering or gambling, or otherwise inconsistent with or contrary to\nthe laws in force;\n(iii) is harmful to child;\n(iv) infringes any patent, trademark, copyright or other proprietary rights;\n(v)\nviolates any law for the time being in force;\n(vi) deceives or misleads the addressee about the origin of the message or knowingly and intentionally\ncommunicates any information which is patently false or misleading in nature but may reasonably be\nperceived as a fact;\n(vii) impersonates another person;\n(viii) threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign\nStates, or public order, or causes incitement to the commission of any cognisable offence or prevents\ninvestigation of any offence or is insulting other nation;\n(ix) contains software virus or any other computer code, file or program designed to interrupt, destroy or\nlimit the functionality of any computer resource;\n(x)\nis patently false and untrue, and is written or published in any form, with the intent to mislead or harass\na person, entity or agency for financial gain or to cause any injury to any person;”.\n(b) the intermediary shall inform its rules and regulations, privacy policy and user\nagreement to the user in English or any language specified in the Eighth Schedule to\nthe Constitution in the language of his choice and shall make reasonable efforts 1[by\nitself, and to cause the users of its computer resource to not host], display, upload,\nmodify, publish, transmit, store, update or share any information that,—\n(i)\nbelongs to another person and to which the user does not have any right;\n(ii)\nis obscene, pornographic, paedophilic, invasive of another’s privacy\nincluding bodily privacy, insulting or harassing on the basis of gender,\nracially or ethnically objectionable, relating or encouraging money\nlaundering or gambling,2[or an online game that causes user harm,] or\npromoting enmity between different groups on the grounds of religion or\ncaste with the intent to incite violence;\n(iii) is harmful to child;\n(iv) infringes any patent, trademark, copyright or other proprietary rights;\n(v)\ndeceives or misleads the addressee about the origin of the message or\nknowingly and intentionally communicates any misinformation or\ninformation which is patently false and untrue or misleading in nature 3[or, in\nrespect of any business of the Central Government, is identified as fake or\nfalse or misleading by such fact check unit of the Central Government as the\nMinistry may, by notification published in the Official Gazette, specify];\n(vi) impersonates another person;\n(vii) threatens the unity, integrity, defence, security or sovereignty of India,\nfriendly relations with foreign States, or public order, or causes incitement to\nthe commission of any cognisable offence, or prevents investigation of any\noffence, or is insulting other nation;\n(viii) contains software virus or any other computer code, file or program designed\nto interrupt, destroy or limit the functionality of any computer resource;\n4[(ix) is in the nature of an online game that is not verified as a permissible online\ngame;\n(x) is in the nature of advertisement or surrogate advertisement or promotion of\nan online game that is not a permissible online game, or of any online gaming\nintermediary o\n[Source text truncated]"
+      },
+      {
+        "source_id": "S3",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "5",
+        "node_type": "rule",
+        "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+        "pages": {
+          "start": 21,
+          "end": 21
+        },
+        "text": "5. Additional due diligence to be observed by an intermediary in relation to news and current\naffairs content.—In addition to adherence to rules 3 and 4, as may be applicable, an intermediary\nshall publish, on an appropriate place on its website, mobile based application or both, as the case\nmay be, a clear and concise statement informing publishers of news and current affairs content that\nin addition to the common terms of service for all users, such publishers shall furnish the details of\ntheir user accounts on the services of such intermediary to the Ministry as may be required under\nrule 18:\n\nProvided that an intermediary may provide such publishers who have provided information\nunder rule 18 with a demonstrable and visible mark of verification as being publishers, which shall\nbe visible to all users of the service.\nExplanation.—This rule relates only to news and current affairs content and shall be administered\nby the Ministry of Information and Broadcasting."
+      },
+      {
+        "source_id": "S4",
+        "document": "Information Technology Act, 2000",
+        "document_type": "act",
+        "section_number": "79",
+        "node_type": "section",
+        "title": "Exemption from liability of intermediary in certain cases",
+        "pages": {
+          "start": 32,
+          "end": 32
+        },
+        "text": "79. Exemption from liability of intermediary in certain cases.–(1) Notwithstanding anything\ncontained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3),\nan intermediary shall not be liable for any third party information, data, or communication link made\navailable or hosted by him.\n(2) The provisions of sub-section (1) shall apply if–\n(a) the function of the intermediary is limited to providing access to a communication system\nover which information made available by third parties is transmitted or temporarily stored or hosted;\nor\n(b) the intermediary does not–\n(i) initiate the transmission,\n(ii) select the receiver of the transmission, and\n(iii) select or modify the information contained in the transmission;\n(c) the intermediary observes due diligence while discharging his duties under this Act and also\nobserves such other guidelines as the Central Government may prescribe in this behalf.\n(3) The provisions of sub-section (1) shall not apply if–\n(a) the intermediary has conspired or abetted or aided or induced, whether by threats or promise\nor otherwise in the commission of the unlawful act;\n(b) upon receiving actual knowledge, or on being notified by the appropriate Government or its\nagency that any information, data or communication link residing in or connected to a computer\nresource controlled by the intermediary is being used to commit the unlawful act, the intermediary\nfails to expeditiously remove or disable access to that material on that resource without vitiating the\nevidence in any manner.\nExplanation.–For the purposes of this section, the expression “third party information” means any\ninformation dealt with by an intermediary in his capacity as an intermediary.\nCHAPTER XIIA\nEXAMINER OF ELECTRONIC EVIDENCE"
+      },
+      {
+        "source_id": "S5",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "7",
+        "node_type": "rule",
+        "title": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the provisions",
+        "pages": {
+          "start": 22,
+          "end": 22
+        },
+        "text": "7. Non-observance of Rules.—Where an intermediary fails to observe these rules, the provisions\nof sub-section (1) of section 79 of the Act shall not be applicable to such intermediary and the\nintermediary shall be liable for punishment under any law for the time being in force including the\nprovisions of the Act and 1[the Bharatiya Nyaya Sanhita, 2023 (45 of 2023)]."
+      }
+    ],
+    "citation_validation": {
+      "valid": true,
+      "reason": null
+    }
   },
   {
     "id": 39,
@@ -2033,7 +2201,91 @@
         "reference_number": "18"
       }
     ],
-    "status": "generation_error",
-    "error": "Groq API request failed. Check the backend logs."
+    "status": "success",
+    "answer": "**Important commencement qualification**\n\nDPDP RULES COMMENCEMENT QUALIFICATION:\nThe uploaded DPDP Rules, 2025 notification specifies staggered commencement:\n- Rules 1, 2 and 17 to 21 commenced on publication (13 November 2025).\n- Rule 4 was scheduled to commence one year after publication (13 November 2026). That scheduled date has passed as of 22 December 2026. The available corpus does not establish whether a later notification changed its commencement position.\n- Rules 3, 5 to 16, 22 and 23 are scheduled to commence eighteen months after publication (13 May 2027).\n- Therefore Rules 6 and 9 are future provisions as of 22 December 2026 under the uploaded notification.\n- Do not describe Rules 6 or 9 as current operative requirements. They may be discussed as scheduled provisions and preparation topics only.\nThese conclusions are based on the uploaded notification and do not establish whether a subsequent official notification changed the commencement position.\n\n---\n\n**What the supplied statutory text says**\n\n- Rule 18 of the *Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021* requires a **publisher of news and current affairs content** and a **publisher of online curated content** to **inform the Ministry about the details of its entity** by **furnishing information together with such documents as may be specified** for the purpose of enabling communication and coordination [S5].\n\n- The information must be **furnished within thirty days of the publication of these rules**, or, if the publisher begins operation in India or comes into existence after the rules have commenced, **within thirty days from the date of start of its operations or its coming into existence**, as the case may be [S5].\n\n- The Ministry may **call for additional information** from the publisher as it deems necessary for implementation of the rule [S5].\n\n**Relevance to an intermediary**\n\n- The text of Rule 18 expressly refers to “publishers of news and current affairs content” and “publishers of online curated content”; it does **not** impose a furnishing‑of‑information obligation on intermediaries generally. Therefore, under the supplied provision, an intermediary is not required to furnish information under Rule 18. The requirement applies only to the categories of publishers mentioned above.",
+    "citations": [
+      {
+        "source_id": "S5",
+        "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "18",
+        "node_type": "rule",
+        "title": "Furnishing of information",
+        "page_start": 28,
+        "page_end": 28,
+        "source_filename": "IT Intermediary Rules, 2021.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "S1",
+        "document": "Digital Personal Data Protection Rules, 2025",
+        "document_type": "rules",
+        "section_number": "23",
+        "node_type": "rule",
+        "title": "Calling for information from Data Fiduciary or intermediary",
+        "pages": {
+          "start": 32,
+          "end": 32
+        },
+        "text": "23. Calling for information from Data Fiduciary or intermediary. — (1) The Central Government may,\nfor such purposes of the Act as are specified in Seventh Schedule, acting through the corresponding\nauthorised person specified in the said Schedule, require any Data Fiduciary or intermediary to furnish such\ninformation as may be called for, within the specified period as may be given in such.\n(2) Where the disclosure of furnishing of information as referred to in sub-rule (1) is likely to prejudicially\naffect the sovereignty and integrity of India or security of the State, the Central Government may require\nthe Data Fiduciary or intermediary to not disclose such furnishing to affected Data Principal or any other\nperson except with the previous permission, in writing, of the authorised person.\n(3) For the purposes of this rule, the expression “intermediary” shall have the same meaning as assigned to\nit in the Information Technology Act, 2000 (21 of 2000)."
+      },
+      {
+        "source_id": "S2",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "5",
+        "node_type": "rule",
+        "title": "Additional due diligence to be observed by an intermediary in relation to news and current",
+        "pages": {
+          "start": 21,
+          "end": 21
+        },
+        "text": "5. Additional due diligence to be observed by an intermediary in relation to news and current\naffairs content.—In addition to adherence to rules 3 and 4, as may be applicable, an intermediary\nshall publish, on an appropriate place on its website, mobile based application or both, as the case\nmay be, a clear and concise statement informing publishers of news and current affairs content that\nin addition to the common terms of service for all users, such publishers shall furnish the details of\ntheir user accounts on the services of such intermediary to the Ministry as may be required under\nrule 18:\n\nProvided that an intermediary may provide such publishers who have provided information\nunder rule 18 with a demonstrable and visible mark of verification as being publishers, which shall\nbe visible to all users of the service.\nExplanation.—This rule relates only to news and current affairs content and shall be administered\nby the Ministry of Information and Broadcasting."
+      },
+      {
+        "source_id": "S3",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "3",
+        "node_type": "rule",
+        "title": "(1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,",
+        "pages": {
+          "start": 5,
+          "end": 13
+        },
+        "text": "3. (1) Due diligence by an intermediary: An intermediary, including 1[a social media intermediary,\na significant social media intermediary and an online gaming intermediary], shall observe the\nfollowing due diligence while discharging its duties, namely:—\n2[(a) the intermediary shall prominently publish on its website, mobile based application or\nboth, as the case may be, the rules and regulations, privacy policy and user agreement\nin English or any language specified in the Eighth Schedule to the Constitution for\naccess or usage of its computer resource by any person in the language of his choice\nand ensure compliance of the same;\n\n1 Subs. by G.S.R. 275(E), dated 6.4.2023 for “social media intermediary and significant social media intermediary”.\n2 Subs. by G.S.R. 794(E), dated 28.10.2022, for clauses (a) and (b) (w.e.f. 28.10.2022). Clauses (a) and (b), before\nsubstitution, stood as under:\n“(a) the intermediary shall prominently publish on its website, mobile based application or both, as the case may\nbe, the rules and regulations, privacy policy and user agreement for access or usage of its computer resource by\nany person;\n(b) the rules and regulations, privacy policy or user agreement of the intermediary shall inform the user of its\ncomputer resource not to host, display, upload, modify, publish, transmit, store, update or share any information\nthat,—\n(i)\nbelongs to another person and to which the user does not have any right;\n(ii)\nis defamatory, obscene, pornographic, paedophilic, invasive of another’s privacy, including bodily\nprivacy, insulting or harassing on the basis of gender, libellous, racially or ethnically objectionable,\nrelating or encouraging money laundering or gambling, or otherwise inconsistent with or contrary to\nthe laws in force;\n(iii) is harmful to child;\n(iv) infringes any patent, trademark, copyright or other proprietary rights;\n(v)\nviolates any law for the time being in force;\n(vi) deceives or misleads the addressee about the origin of the message or knowingly and intentionally\ncommunicates any information which is patently false or misleading in nature but may reasonably be\nperceived as a fact;\n(vii) impersonates another person;\n(viii) threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign\nStates, or public order, or causes incitement to the commission of any cognisable offence or prevents\ninvestigation of any offence or is insulting other nation;\n(ix) contains software virus or any other computer code, file or program designed to interrupt, destroy or\nlimit the functionality of any computer resource;\n(x)\nis patently false and untrue, and is written or published in any form, with the intent to mislead or harass\na person, entity or agency for financial gain or to cause any injury to any person;”.\n(b) the intermediary shall inform its rules and regulations, privacy policy and user\nagreement to the user in English or any language specified in the Eighth Schedule to\nthe Constitution in the language of his choice and shall make reasonable efforts 1[by\nitself, and to cause the users of its computer resource to not host], display, upload,\nmodify, publish, transmit, store, update or share any information that,—\n(i)\nbelongs to another person and to which the user does not have any right;\n(ii)\nis obscene, pornographic, paedophilic, invasive of another’s privacy\nincluding bodily privacy, insulting or harassing on the basis of gender,\nracially or ethnically objectionable, relating or encouraging money\nlaundering or gambling,2[or an online game that causes user harm,] or\npromoting enmity between different groups on the grounds of religion or\ncaste with the intent to incite violence;\n(iii) is harmful to child;\n(iv) infringes any patent, trademark, copyright or other proprietary rights;\n(v)\ndeceives or misleads the addressee about the origin of the message or\nknowingly and intentionally communicates any misinformation or\ninformation which is patently false and untrue or misleading in nature 3[or, in\nrespect of any business of the Central Government, is identified as fake or\nfalse or misleading by such fact check unit of the Central Government as the\nMinistry may, by notification published in the Official Gazette, specify];\n(vi) impersonates another person;\n(vii) threatens the unity, integrity, defence, security or sovereignty of India,\nfriendly relations with foreign States, or public order, or causes incitement to\nthe commission of any cognisable offence, or prevents investigation of any\noffence, or is insulting other nation;\n(viii) contains software virus or any other computer code, file or program designed\nto interrupt, destroy or limit the functionality of any computer resource;\n4[(ix) is in the nature of an online game that is not verified as a permissible online\ngame;\n(x) is in the nature of advertisement or surrogate advertisement or promotion of\nan online game that is not a permissible online game, or of any online gaming\nintermediary o\n[Source text truncated]"
+      },
+      {
+        "source_id": "S4",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "6",
+        "node_type": "rule",
+        "title": "Notification of other intermediary",
+        "pages": {
+          "start": 21,
+          "end": 22
+        },
+        "text": "6. Notification of other intermediary.—(1) The Ministry may by order, for reasons to be recorded\nin writing, require any intermediary, which is not a significant social media intermediary, to comply\nwith all or any of the obligations mentioned under rule 4, if the services of that intermediary permits\nthe publication or transmission of information in a manner that may create a material risk of harm\nto the sovereignty and integrity of India, security of the State, friendly relations with foreign States\nor public order.\n(2) The assessment of material risk of harm referred to in sub-rule (1) shall be made having regard\nto the nature of services of such intermediary, and if those services permit,—\n(a) interaction between users, notwithstanding, whether it is the primary purpose of that\nintermediary; and\n(b) the publication or transmission of information to a significant number of other users as\nwould be likely to result in widespread dissemination of such information.\n(3) An order under this rule may be issued in relation to a specific part of the computer resources of\nany website, mobile based application or both, as the case may be, if such specific part is in the\nnature of an intermediary:\n\nProvided that where such order is issued, an entity may be required to comply with all or\nany of the obligations mentions under rule 4, in relation to the specific part of its computer resource\nwhich is in the nature of an intermediary."
+      },
+      {
+        "source_id": "S5",
+        "document": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+        "document_type": "rules",
+        "section_number": "18",
+        "node_type": "rule",
+        "title": "Furnishing of information",
+        "pages": {
+          "start": 28,
+          "end": 28
+        },
+        "text": "18. Furnishing of information.—(1) A publisher of news and current affairs content and a\npublisher of online curated content operating in the territory of India, shall inform the Ministry about\nthe details of its entity by furnishing information along with such documents as may be specified,\nfor the purpose of enabling communication and coordination.\n(2) The information referred to in sub-rule (1) shall be furnished within a period of thirty days of\nthe publication of these rules, and where such publisher begins operation in the territory of India or\ncomes into existence after commencement of these rules, within thirty days from the date of start of\nits operations in the territory of India or its coming into existence, as the case may be.\n(3) The publisher of news and current affairs content and the publisher of online curated content\nshall publish periodic compliance report every month mentioning the details of grievances received\nand action taken thereon.\n(4) The Ministry may call for such additional information from the publisher as it may consider\nnecessary for the implementation of this Rule."
+      }
+    ],
+    "citation_validation": {
+      "valid": true,
+      "reason": null
+    }
   }
 ]

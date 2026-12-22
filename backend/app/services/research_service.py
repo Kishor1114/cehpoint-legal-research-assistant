@@ -1,4 +1,4 @@
-
+﻿
 import json
 import re
 
@@ -776,7 +776,7 @@ class ResearchService:
 
             for item in closest:
                 answer += (
-                    f"\n- {item['document_title']} — "
+                    f"\n- {item['document_title']} â€” "
                     f"{item['node_type']} {item['section_number']}: "
                     f"{item['title'] or 'Untitled provision'}"
                 )
@@ -824,9 +824,7 @@ MANDATORY CITATION REQUIREMENTS:
 1. Every factual legal statement must have an inline citation.
 2. Use the exact source ID format, such as [S1] or [S2].
 3. The source ID must exist in the supplied source material.
-4. Rule 13 is identified by [S1] if the supplied source mapping
-   identifies Rule 13 as S1. Do not assume this mapping unless
-   it is actually present in the supplied context.
+4. Never assume a source-ID mapping; use only the IDs in the supplied source material.
 5. Cite the exact provision that supports each statement.
 6. Do not invent or interchange source IDs.
 7. Do not make unsupported claims about current legal status.
